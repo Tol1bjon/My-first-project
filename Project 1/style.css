@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+header{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+header div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+header nav .red{
+    color: red;
+}
+.section img{
+    width: 100%;
+}
+.section2{
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px;
+    padding-bottom: 150px;
+}
+.section2 h1{
+    text-align: center;
+    padding-bottom: 30px;
+}
+.section2 div{
+    display: flex;
+    justify-content: space-around;
+}
+.section2 div aside{
+    border: 1px solid gray;
+    width: 20%;
+    padding: 20px;
+}
+.grey{
+    color: gray;
+}
+.section3{
+    padding-bottom: 150px;
+    max-width: 1200px;
+    margin: auto;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.section3 .information{
+    width: 23%;
+    background-color: #2947A9;
+    padding: 30px;
+    height: 40%;
+    position: absolute;
+    right: 30px;
+    top: 120px;
+}
+.section3 .information button{
+    color: #2947A9;
+    background-color: white;
+    padding: 7px 15px;
+    border: none;
+    border-radius: 5px;
+}
+.section4{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #F5F7F7;
+}
+.section4 .container{
+    max-width: 1200px;
+    margin: auto;
+}
+.section4 .container h1{
+    text-align: center;
+}
+.section4 .container aside{
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    display: grid;
+    grid-template: repeat(2, 180px) / repeat(3, 300px);
+    gap: 100px;
+}
+.section4 .container aside div{
+    text-align: center;
+    align-content: center;
+    border-radius: 5px;
+}
+.item1{
+    background-color: white;
+    color: #2947A9;
+}
+.item1 img{
+    padding: 10px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #E0E3EB;
+}
+.item2{
+    background-color: #2947A9;
+    color: white;
+}
+.item2 img{
+    padding: 10px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid white;
+}
+.section5{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.section5 .position{
+    width: 60%;
+}
+.section5 .position div{
+    position: relative;
+    padding: 30px;
+    width: 35%;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+.size-h{
+    font-size: 50px;
+}
+.size-p{
+    font-size: 25px;
+}
+.section5 .position .box1{
+    position: relative;
+    left: 230px;
+    top: 45px;
+    z-index: 2;
+}
+.section5 .position .box3{
+    position: relative;
+    left: 200px;
+    top: -30px;
+    z-index: 2;
+}
+.section5 .position .box4{
+    position: relative;
+    left: 40px;
+    top: -60px;
+    z-index: 1;
+}
+.section5 .position .box1 img{
+    position: absolute;
+    top: -43px;
+    right: -23px;
+}
+.section5 .position .box2 img{
+    position: absolute;
+    top: -45px;
+    left: -30px;
+}
+.section5 .position .box3 img{
+    position: absolute;
+    top: -30px;
+    right: -20px;
+}
+.section5 .position .box4 img{
+    position: absolute;
+    bottom: -40px;
+    right: -20px;
+}
+.section5 .years{
+    width: 29%;
+}
+.blue{
+    color: #2947A9;
+}
+.section5 .years button{
+    border: none;
+    background-color: #2947A9;
+    color: white;
+    padding: 7px 15px;
+}
+.section6{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-image: url(./unsplash_MP0bgaS_d1c.png);
+}
+.section6 div{
+    max-width: 1200px;
+    margin: auto;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.section6 div aside button{
+    color: white;
+    border: 2px solid white;
+    padding: 9px 15px;
+    background-color: transparent;
+}
+.section7{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 80px;
+    padding-bottom: 30px;
+}
+.section7 .nav-grid .border{
+    padding-left: 10px;
+    border-left: 5px solid #2947A9;
+}
+.section7 .grid{
+    display: grid;
+    grid-template: repeat(2, 310px) / repeat(2, 350px);
+    gap: 30px;
+}
+.section7 .grid div{
+    color: white;
+    background-color: #2947A9;
+}
+.section7 .grid div img{
+    width: 100%;
+}
+.section7 .grid div h4, p{
+    position: relative;
+    left: 10px;
+}
+.section8{
+    padding-bottom: 80px;
+}
+.section8 .Back-next{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    position: relative;
+    left: 635px;
+}
+.section8 .Back-next button{
+    padding: 13px 100px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.section9{
+    background-color: #F6F8F7;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.section9 .con-section9{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.section9 .con-section9 .text{
+    text-align: center;
+}
+.section9 .con-section9 .input div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.section9 .con-section9 .input div input{
+    padding: 15px 20px;
+    padding-right: 100px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.section9 .con-section9 .textarea{
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    margin-top: -25px;
+    padding: 15px 20px;
+    padding-right: 500px;
+    padding-bottom: 150px;
+    background-color: white;
+}
+.section9 .con-section9 button{
+    color: white;
+    background-color: #2947A9;
+    padding: 10px 50px;
+    border: none;
+}
+.section10{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.section10 aside div input{
+    padding: 7px 15px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.section10 aside div button{
+    padding: 7px 15px;
+    border-radius: 5px;
+    background-color: #F9995D;
+    color: white;
+    border: none;
+}
+.section10 aside .img{
+    display: flex;
+    gap: 10px;
+}
+footer{
+    background-color: #2947A9;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+footer div{
+    max-width: 1200px;
+    margin: auto;
+    color: white;
+}
